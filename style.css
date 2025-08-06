@@ -1,0 +1,85 @@
+/* --- Overall page styling --- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Heading --- */
+#main-heading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* --- Input section --- */
+.grid-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* --- Input fields --- */
+#todo-input,
+#todo-date {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 160px;
+}
+
+/* --- Add button --- */
+.btn-todo {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-todo:hover {
+  background-color: #006400;
+}
+
+/* --- Todo list container --- */
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 380px;
+}
+
+/* --- Each todo item row --- */
+.todo-container div {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* --- Delete button --- */
+.btn-delete {
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-delete:hover {
+  background-color: #a52a2a;
+}
